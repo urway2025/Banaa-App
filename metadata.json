@@ -1,0 +1,7 @@
+{
+  "name": "Bana’a 360 v6",
+  "description": "Premium Kuwaiti construction platform for AI-powered design, pricing, and building. Bilingual EN/AR support with Firebase integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
